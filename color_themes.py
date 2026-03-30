@@ -1,0 +1,98 @@
+# カラーテーマ定義
+# 各テーマは背景色、カード色、アクセント色、テキスト色、ボーダー色を持つ
+
+THEMES = {
+    "ダーク (デフォルト)": {
+        "bg": "#202020",
+        "card_bg": "#2b2b2b",
+        "card_border": "#444444",
+        "accent": "#00bcd4",
+        "accent_hover": "#00acc1",
+        "text": "#ffffff",
+        "text_sub": "#8c8c8c",
+        "yt_color": "#FF4D4F",
+        "tt_color": "#00F2FE",
+    },
+    "ミッドナイトブルー": {
+        "bg": "#0d1b2a",
+        "card_bg": "#1b2838",
+        "card_border": "#2a3f5f",
+        "accent": "#4fc3f7",
+        "accent_hover": "#29b6f6",
+        "text": "#e0e0e0",
+        "text_sub": "#7aa2c4",
+        "yt_color": "#ff6b6b",
+        "tt_color": "#69f0ae",
+    },
+    "サイバーパンク": {
+        "bg": "#0a0a0a",
+        "card_bg": "#1a0a2e",
+        "card_border": "#6c2eb9",
+        "accent": "#ff00ff",
+        "accent_hover": "#e600e6",
+        "text": "#f0e6ff",
+        "text_sub": "#b388ff",
+        "yt_color": "#ff1744",
+        "tt_color": "#00e5ff",
+    },
+    "フォレストグリーン": {
+        "bg": "#1a2e1a",
+        "card_bg": "#223322",
+        "card_border": "#3a5a3a",
+        "accent": "#66bb6a",
+        "accent_hover": "#4caf50",
+        "text": "#e0f2e0",
+        "text_sub": "#81c784",
+        "yt_color": "#ff8a65",
+        "tt_color": "#80deea",
+    },
+    "サンセットオレンジ": {
+        "bg": "#1f1210",
+        "card_bg": "#2d1a15",
+        "card_border": "#5a3428",
+        "accent": "#ff7043",
+        "accent_hover": "#f4511e",
+        "text": "#fff3e0",
+        "text_sub": "#ffab91",
+        "yt_color": "#ef5350",
+        "tt_color": "#4dd0e1",
+    },
+    "ローズピンク": {
+        "bg": "#1a0f14",
+        "card_bg": "#2a1520",
+        "card_border": "#5a2a40",
+        "accent": "#f06292",
+        "accent_hover": "#ec407a",
+        "text": "#fce4ec",
+        "text_sub": "#f48fb1",
+        "yt_color": "#ff5252",
+        "tt_color": "#80cbc4",
+    },
+    "モノクローム": {
+        "bg": "#181818",
+        "card_bg": "#252525",
+        "card_border": "#3a3a3a",
+        "accent": "#b0b0b0",
+        "accent_hover": "#909090",
+        "text": "#e0e0e0",
+        "text_sub": "#757575",
+        "yt_color": "#ef9a9a",
+        "tt_color": "#90caf9",
+    },
+    "オーシャンブルー": {
+        "bg": "#0a1929",
+        "card_bg": "#132f4c",
+        "card_border": "#1e4976",
+        "accent": "#5090d3",
+        "accent_hover": "#3d7ec0",
+        "text": "#cce5ff",
+        "text_sub": "#7eb8da",
+        "yt_color": "#ff6b6b",
+        "tt_color": "#64ffda",
+    },
+}
+
+THEME_NAMES = list(THEMES.keys())
+
+def get_theme(name: str) -> dict:
+    return THEMES.get(name, THEMES["ダーク (デフォルト)"])
